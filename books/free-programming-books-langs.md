@@ -1453,6 +1453,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [The Julia Express](http://bogumilkaminski.pl/files/julia_express.pdf) - Bogumił Kamiński (PDF)
 * [Think Julia](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html) - Ben Lauwens, Allen Downey (GitBook) (CC BY-NC)
 
+* [My New Kotlin Resource](https://example.com)
 
 ### Kotlin
 
